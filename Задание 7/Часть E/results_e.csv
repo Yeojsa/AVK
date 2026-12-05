@@ -1,0 +1,9 @@
+seq,version,ns_per_op
+const,switch,0.3787
+const,fptr,0.9634
+cycle,switch,0.4034
+cycle,fptr,1.2604
+random,switch,6.3125
+random,fptr,6.1177
+const,direct_noinline,0.3823
+const,direct_inline,0.3840

@@ -1,0 +1,13 @@
+build,workload,func,ns_per_elem
+pgo_base,biased,filter_sum,0.4005
+pgo_base,biased,dispatch,1.0167
+pgo_base,random,filter_sum,0.4097
+pgo_base,random,dispatch,6.1022
+pgo_biased,biased,filter_sum,0.1834
+pgo_biased,biased,dispatch,0.8500
+pgo_biased,random,filter_sum,0.2051
+pgo_biased,random,dispatch,5.5098
+pgo_random,biased,filter_sum,0.1905
+pgo_random,biased,dispatch,0.8501
+pgo_random,random,filter_sum,0.1977
+pgo_random,random,dispatch,5.4919

@@ -1,0 +1,11 @@
+test,ns_per_elem
+ascii_cmp_branchy,2.2388
+ascii_cmp_branchless,0.3235
+ascii_lut_256,0.2048
+orders_single_if,2.9256
+orders_split_2pass,3.4633
+flag_inc_if,2.9612
+flag_inc_arith,0.4164
+flag_zero_if,2.9757
+flag_zero_arith,0.4353
+flag_zero_cmov,2.9786
