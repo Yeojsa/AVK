@@ -1,0 +1,5 @@
+# mode ms bytes_per_op eff_gbs
+sum_x_aos 5.247 12.0 22.87
+sum_x_soa 1.473 4.0 27.15
+sum_xyz_aos 7.099 4.0 16.90
+sum_xyz_soa 3.185 4.0 37.68
