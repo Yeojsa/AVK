@@ -1,0 +1,15 @@
+STREAM TRIAD (384 МБ > L3)
+threads=1 triad_best_gbs=29.03 check=7.0
+threads=8 triad_best_gbs=60.45 check=7.0
+threads=12 triad_best_gbs=54.21 check=7.0
+threads=24 triad_best_gbs=52.33 check=7.0
+
+CPU MHz (/proc/cpuinfo)
+cpu MHz		: 2419.200
+cpu MHz		: 2419.200
+cpu MHz		: 2419.200
+cpu MHz		: 2419.200
+
+NUMPY REFERENCE (float32)
+numpy n=1000 median_sec=0.081793 gflops=24.452
+numpy n=1920 median_sec=0.645023 gflops=21.946
